@@ -6,7 +6,12 @@
    "vu": true,
    "ok": true,
    "maj": "2026-12-11",
-   "suite": 0
+   "suite": 0,
+   "chg": {
+    "ajouts": 0,
+    "retraits": 0,
+    "modifs": 0
+   }
   },
   "ft_ag": {
    "lib": "Agences France Travail",
@@ -14,7 +19,12 @@
    "vu": true,
    "ok": true,
    "maj": "2026-12-11",
-   "suite": 0
+   "suite": 0,
+   "chg": {
+    "ajouts": 0,
+    "retraits": 0,
+    "modifs": 0
+   }
   },
   "ft_lbb": {
    "lib": "Entreprises qui recrutent (France Travail)",
@@ -22,7 +32,12 @@
    "vu": true,
    "ok": true,
    "maj": "2026-12-11",
-   "suite": 0
+   "suite": 0,
+   "chg": {
+    "ajouts": 0,
+    "retraits": 0,
+    "modifs": 0
+   }
   },
   "ft_ev": {
    "lib": "Événements emploi (France Travail)",
@@ -30,7 +45,12 @@
    "vu": true,
    "ok": true,
    "maj": "2026-12-11",
-   "suite": 0
+   "suite": 0,
+   "chg": {
+    "ajouts": 0,
+    "retraits": 0,
+    "modifs": 0
+   }
   },
   "controle": {
    "lib": "Contrôle avant publication",
@@ -46,10 +66,15 @@
    "vu": true,
    "ok": true,
    "maj": "2026-12-11",
-   "suite": 0
+   "suite": 0,
+   "chg": {
+    "ajouts": 0,
+    "retraits": 0,
+    "modifs": 0
+   }
   }
  },
- "nuit": "2026-12-11T07:08Z",
+ "nuit": "2026-12-11T07:24Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
