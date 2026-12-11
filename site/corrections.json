@@ -1,0 +1,16 @@
+{
+ "qui": "la communauté de communes",
+ "mode_d_emploi": "Une ligne par lieu à corriger. action : \"deplacer\" (nouvelle adresse) ou \"fermer\". nom : une partie du nom affiché. commune : code Insee. lat et lon : position (clic droit sur geoportail.gouv.fr ou openstreetmap.org). date : jour de la correction. Retirer la ligne quand l'onglet Coulisses indique « correction à retirer ».",
+ "corrections": [
+  {
+   "nom": "Pharmacie de Tigy",
+   "commune": "45324",
+   "action": "deplacer",
+   "adresse": "Rue d'Orléans, 45510 Tigy",
+   "lat": 47.7951,
+   "lon": 2.19756,
+   "date": "2026-12-11",
+   "note": "déménagée à l'été 2026 ; numéro et position exacte à préciser"
+  }
+ ]
+}
