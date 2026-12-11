@@ -326,6 +326,14 @@ def assembler():
     if os.path.exists(ancien):
         try: D["ft"] = json.load(open(ancien, encoding="utf-8")).get("ft") or D["ft"]
         except Exception: pass
+    try:  # contour du territoire (estompe l'extérieur sur la carte) ; facultatif si shapely est absent
+        from shapely.geometry import shape
+        from shapely.ops import unary_union
+        u = unary_union([shape(c["g"]).buffer(0) for c in D["communes"]]).buffer(0.0006).buffer(-0.0006).simplify(0.0006)
+        D["contour"] = [[[round(x, 5), round(y, 5)] for x, y in pl.exterior.coords]
+                        for pl in ([u] if u.geom_type == "Polygon" else list(u.geoms)) if pl.area > 1e-6]
+    except ImportError:
+        pass
     json.dump(D, open(ancien, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     adresses(cs)
     log("data.json", {k: (len(v) if hasattr(v, "__len__") else v) for k, v in D.items()})
