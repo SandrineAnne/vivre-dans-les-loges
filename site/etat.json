@@ -2,23 +2,23 @@
  "sources": {
   "tourisme": {
    "lib": "Sorties, balades et lieux (DATAtourisme)",
-   "essai": "2026-12-11",
+   "essai": "2026-12-12",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-11",
+   "maj": "2026-12-12",
    "suite": 0,
    "chg": {
     "ajouts": 0,
-    "retraits": 0,
-    "modifs": 0
+    "retraits": 1,
+    "modifs": 2
    }
   },
   "ft_ag": {
    "lib": "Agences France Travail",
-   "essai": "2026-12-11",
+   "essai": "2026-12-12",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-11",
+   "maj": "2026-12-12",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -28,10 +28,10 @@
   },
   "ft_lbb": {
    "lib": "Entreprises qui recrutent (France Travail)",
-   "essai": "2026-12-11",
+   "essai": "2026-12-12",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-11",
+   "maj": "2026-12-12",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -41,10 +41,10 @@
   },
   "ft_ev": {
    "lib": "Événements emploi (France Travail)",
-   "essai": "2026-12-11",
+   "essai": "2026-12-12",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-11",
+   "maj": "2026-12-12",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -54,18 +54,18 @@
   },
   "controle": {
    "lib": "Contrôle avant publication",
-   "essai": "2026-12-11",
+   "essai": "2026-12-12",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-11",
+   "maj": "2026-12-12",
    "suite": 0
   },
   "sante": {
    "lib": "Professionnels et lieux de santé (Assurance maladie, FINESS)",
-   "essai": "2026-12-11",
+   "essai": "2026-12-12",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-11",
+   "maj": "2026-12-12",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -74,7 +74,7 @@
    }
   }
  },
- "nuit": "2026-12-11T19:56Z",
+ "nuit": "2026-12-12T05:19Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
