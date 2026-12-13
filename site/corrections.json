@@ -6,11 +6,11 @@
    "nom": "Pharmacie de Tigy",
    "commune": "45324",
    "action": "deplacer",
-   "adresse": "Rue d'Orléans, 45510 Tigy",
-   "lat": 47.7951,
-   "lon": 2.19756,
-   "date": "2026-12-11",
-   "note": "déménagée à l'été 2026 ; numéro et position exacte à préciser"
+   "adresse": "Rue d'Orléans, angle du chemin du Pauroy, 45510 Tigy",
+   "lat": 47.79449,
+   "lon": 2.18487,
+   "date": "2026-12-13",
+   "note": "déménagée à l'été 2026 ; position relevée sur place (angle rue d'Orléans et chemin du Pauroy) ; numéro à préciser"
   }
  ]
 }
