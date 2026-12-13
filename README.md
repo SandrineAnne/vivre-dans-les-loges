@@ -1,6 +1,13 @@
 # Vivre dans les Loges — prototype
 
-Prototype de démonstration d'un portail d'accueil des nouveaux arrivants et nouveaux salariés de la Communauté de communes des Loges (20 communes du Loiret, entre Loire et forêt d'Orléans), proposé à la Communauté de communes des Loges. **Ce n'est pas un service officiel.** L'univers visuel s'inspire de la charte de la Communauté de communes (couleurs, police) sans en reprendre le logo.
+> [!WARNING]
+> ## Démonstration non officielle et non contractuelle
+> Ce site et ce dépôt ne sont **pas** ceux de la Communauté de communes des Loges et **ne l'engagent pas**.
+> C'est une démonstration, réalisée à partir de données publiques, pour montrer ce que permet le commun
+> numérique [vivre-dans-un-territoire](https://github.com/SandrineAnne/vivre-dans-un-territoire).
+> Aucun logo ni aucune marque de la communauté de communes n'y est utilisé.
+
+Prototype de démonstration d'un portail d'accueil des nouveaux arrivants et nouveaux salariés de la Communauté de communes des Loges (20 communes du Loiret, entre Loire et forêt d'Orléans), proposé à la Communauté de communes des Loges. **Ce n'est pas un service officiel.** L'univers visuel s'inspire des couleurs du territoire, sans logo ni marque de la communauté de communes.
 
 Le visiteur tape sa future adresse : écoles et collège de secteur, lycées de la métropole voisine, santé, commerces, transports, temps de trajet vers Orléans en voiture et en car Rémi, trains pour Paris, balades, sorties, entreprises qui recrutent et prix du logement s'affichent, chacun avec sa source.
 
