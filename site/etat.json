@@ -72,9 +72,35 @@
     "retraits": 0,
     "modifs": 0
    }
+  },
+  "carbu": {
+   "lib": "Prix des carburants (prix-carburants.gouv.fr)",
+   "essai": "2026-12-13",
+   "vu": true,
+   "ok": true,
+   "maj": "2026-12-13",
+   "suite": 0,
+   "chg": {
+    "ajouts": 41,
+    "retraits": 0,
+    "modifs": 0
+   }
+  },
+  "dae": {
+   "lib": "Défibrillateurs (Géo'DAE)",
+   "essai": "2026-12-13",
+   "vu": true,
+   "ok": true,
+   "maj": "2026-12-13",
+   "suite": 0,
+   "chg": {
+    "ajouts": 35,
+    "retraits": 8,
+    "modifs": 0
+   }
   }
  },
- "nuit": "2026-12-13T08:08Z",
+ "nuit": "2026-12-13T17:26Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
