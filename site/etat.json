@@ -10,7 +10,7 @@
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 1
+    "modifs": 0
    }
   },
   "ft_ag": {
@@ -36,7 +36,7 @@
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 9
+    "modifs": 0
    }
   },
   "ft_ev": {
@@ -47,8 +47,8 @@
    "maj": "2026-12-17",
    "suite": 0,
    "chg": {
-    "ajouts": 1,
-    "retraits": 2,
+    "ajouts": 0,
+    "retraits": 0,
     "modifs": 0
    }
   },
@@ -81,9 +81,9 @@
    "maj": "2026-12-17",
    "suite": 0,
    "chg": {
-    "ajouts": 1,
+    "ajouts": 0,
     "retraits": 0,
-    "modifs": 29
+    "modifs": 0
    }
   },
   "dae": {
@@ -107,13 +107,13 @@
    "maj": "2026-12-17",
    "suite": 0,
    "chg": {
-    "ajouts": 1951,
+    "ajouts": 0,
     "retraits": 0,
     "modifs": 0
    }
   }
  },
- "nuit": "2026-12-17T10:21Z",
+ "nuit": "2026-12-17T10:30Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
