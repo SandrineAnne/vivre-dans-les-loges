@@ -47,8 +47,8 @@
    "maj": "2026-12-18",
    "suite": 0,
    "chg": {
-    "ajouts": 1,
-    "retraits": 0,
+    "ajouts": 4,
+    "retraits": 2,
     "modifs": 0
    }
   },
@@ -119,7 +119,7 @@
    "suite": 0,
    "ok": true,
    "chg": {
-    "ajouts": 7,
+    "ajouts": 0,
     "retraits": 0,
     "modifs": 0
    },
@@ -129,7 +129,7 @@
    ]
   }
  },
- "nuit": "2026-12-18T07:09Z",
+ "nuit": "2026-12-18T10:01Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
