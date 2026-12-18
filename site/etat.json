@@ -2,23 +2,23 @@
  "sources": {
   "tourisme": {
    "lib": "Sorties, balades et lieux (DATAtourisme)",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0,
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 0
+    "modifs": 1
    }
   },
   "ft_ag": {
    "lib": "Agences France Travail",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -28,10 +28,10 @@
   },
   "ft_lbb": {
    "lib": "Entreprises qui recrutent (France Travail)",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -41,31 +41,31 @@
   },
   "ft_ev": {
    "lib": "Événements emploi (France Travail)",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0,
    "chg": {
-    "ajouts": 0,
-    "retraits": 1,
+    "ajouts": 3,
+    "retraits": 0,
     "modifs": 0
    }
   },
   "controle": {
    "lib": "Contrôle avant publication",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0
   },
   "sante": {
    "lib": "Professionnels et lieux de santé (Assurance maladie, FINESS)",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -75,23 +75,23 @@
   },
   "carbu": {
    "lib": "Prix des carburants (prix-carburants.gouv.fr)",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0,
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 0
+    "modifs": 2
    }
   },
   "dae": {
    "lib": "Défibrillateurs (Géo'DAE)",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -101,19 +101,19 @@
   },
   "entr": {
    "lib": "Entreprises du territoire (SIRENE, Insee)",
-   "essai": "2026-12-17",
+   "essai": "2026-12-18",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-17",
+   "maj": "2026-12-18",
    "suite": 0,
    "chg": {
-    "ajouts": 1,
+    "ajouts": 0,
     "retraits": 0,
     "modifs": 0
    }
   }
  },
- "nuit": "2026-12-17T13:02Z",
+ "nuit": "2026-12-18T04:00Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
