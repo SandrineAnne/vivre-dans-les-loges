@@ -9,15 +9,25 @@
 
 Prototype de démonstration d'un portail d'accueil des nouveaux arrivants et nouveaux salariés de la Communauté de communes des Loges (20 communes du Loiret, entre Loire et forêt d'Orléans), proposé à la Communauté de communes des Loges. **Ce n'est pas un service officiel.** L'univers visuel s'inspire des couleurs du territoire, sans logo ni marque de la communauté de communes.
 
-Le visiteur tape sa future adresse : écoles et collège de secteur, lycées de la métropole voisine, santé, commerces, transports, temps de trajet vers Orléans en voiture et en car Rémi, trains pour Paris, balades, sorties, entreprises qui recrutent et prix du logement s'affichent, chacun avec sa source.
+**[Voir le site](https://sandrineanne.github.io/vivre-dans-les-loges/)** · [un exemple, de Palaiseau à Tigy](https://sandrineanne.github.io/vivre-dans-les-loges/#accueil?o=91477&p=45324&ici=45324&f=famille) · [la future nuit](https://sandrineanne.github.io/vivre-dans-les-loges/#nuit)
 
-> **Gestionnaires** : le mode d'emploi complet (suivi de chaque nuit, ce qu'il faut tenir à jour, limites, coûts) est dans [GUIDE-GESTIONNAIRE.md](GUIDE-GESTIONNAIRE.md). Pendant la phase de démonstration, l'onglet « Coulisses » du site le montre aussi, pour mesurer ce que permet l'outil et ce qu'il reste à faire au porteur ; il sera retiré à la mise en service (le site public ne garde alors que les mentions légales et les sources).
+Le candidat répond à trois questions : où il vit, où serait le poste, avec qui il viendrait. Le site lui montre **ce qui change**, sources à l'appui : loyer, lumière la nuit, personnes qui ont fait le même chemin, emploi du conjoint, garde des tout-petits, et ce qu'il faut savoir avant de dire oui (voiture, gare, hôpital, médecin). Il peut ajouter la commune d'un autre poste, et envoyer la comparaison à son conjoint.
+
+![La comparaison, de Palaiseau à Châteauneuf-sur-Loire : loyer, nuit, arrivées, emploi du conjoint](docs/comparaison.webp)
+
+![Votre future nuit : le paysage d'ici, sous le ciel mesuré par satellite](docs/future-nuit.webp)
+
+S'il a déjà une adresse en tête, il la tape : écoles et collège de secteur, lycées de la métropole voisine, santé, commerces, transports, temps de trajet vers Orléans en voiture et en car Rémi, trains pour Paris, balades, sorties, entreprises qui recrutent et prix du logement s'affichent, chacun avec sa source.
+
+> **Gestionnaires** : le mode d'emploi complet (suivi de chaque jour, ce qu'il faut tenir à jour, limites, coûts) est dans [GUIDE-GESTIONNAIRE.md](GUIDE-GESTIONNAIRE.md). Pendant la phase de démonstration, l'onglet « Coulisses » du site le montre aussi, pour mesurer ce que permet l'outil et ce qu'il reste à faire au porteur ; il sera retiré à la mise en service (le site public ne garde alors que les mentions légales et les sources).
 
 ## Comment ça marche
 
 - `site/` : le site, uniquement des fichiers fixes (aucun serveur, aucune base de données, aucun service tiers).
-- `robot/` : scripts Python (bibliothèque standard seulement) qui relisent chaque nuit les sources ouvertes.
-- `.github/workflows/mise-a-jour.yml` : chaque nuit, GitHub lance les scripts, enregistre les données du jour et publie le site sur GitHub Pages. Si une source ne répond pas, la version de la veille est gardée et le bilan de la nuit (`site/etat.json`) l'indique dans le récapitulatif de la nuit (onglet **Actions**).
+- `robot/` : scripts Python (bibliothèque standard seulement) qui relisent chaque jour les sources ouvertes.
+- `.github/workflows/mise-a-jour.yml` : une fois par jour (heure non garantie par GitHub, le plus souvent le matin), relit les sources, contrôle, publie, puis vérifie que la page en ligne est la bonne. La tâche est programmée quatre fois : la première qui passe travaille, les suivantes réessaient seulement les sources en panne. La version de la veille est gardée si une source ne répond pas.
+- `.github/workflows/contenus.yml` : plusieurs fois par jour, publie les textes tenus dans Grist et vérifie que le robot est bien passé depuis moins de 36 heures.
+- `.github/workflows/mensuel.yml` : une fois par mois, reprend les données annuelles, cherche les nouvelles éditions et envoie le bilan aux gestionnaires.
 - `outils/` : versions de travail des scripts qui ont construit le site (données de référence, textes, visite). Ils ne tournent pas sur GitHub.
 
 ## Modifier les textes sans code
@@ -26,7 +36,9 @@ Textes du site, phrases des communes, dates des rencontres, contacts et histoire
 
 ## Être prévenu quand des données ne sont plus mises à jour
 
-Chaque nuit, le robot écrit un bilan source par source (mise à jour ou non, pourquoi, que faire), visible dans l'onglet **Actions** du dépôt (récapitulatif de chaque nuit). Si une même source échoue **deux nuits de suite**, il ouvre une fiche « Données non mises à jour » dans l'onglet **Issues**, la tient à jour, puis la ferme seule quand tout est revenu.
+Chaque jour, le robot écrit un bilan source par source (mise à jour ou non, pourquoi, que faire), visible dans l'onglet **Actions** du dépôt (récapitulatif de chaque jour). Si une même source échoue **deux jours de suite**, il ouvre une fiche « Données non mises à jour » dans l'onglet **Issues**, la tient à jour, puis la ferme seule quand tout est revenu.
+
+**Chaque mois**, un bilan d'une page arrive de la même façon : jours sans panne, changements repris, ce qu'il reste à faire. Si le robot se tait 36 heures, une fiche le signale aussi. La fiabilité des 30 derniers jours est affichée dans la rubrique « Coulisses » du site.
 
 Pour recevoir ces fiches par courriel : avoir un compte GitHub (gratuit), puis bouton **Watch** en haut de la page du dépôt → « Custom » → cocher « Issues ». Chaque gestionnaire le fait pour lui-même.
 
@@ -34,7 +46,7 @@ Pour recevoir ces fiches par courriel : avoir un compte GitHub (gratuit), puis b
 
 Les lieux viennent des sources publiques (Assurance maladie, FINESS, OpenStreetMap…), qui ont parfois des mois de retard sur le terrain. Chaque lieu de la carte a un bouton « Signaler une erreur » qui prépare un e-mail au référent.
 
-Le référent note le changement dans `site/corrections.json` (bouton ✏️ sur GitHub) : action `deplacer` (nouvelle adresse et position) ou `fermer`. Le site applique la correction aussitôt, avec la mention « corrigé par… le… ». Chaque nuit, le robot vérifie si la source a rattrapé son retard ; le bilan de la nuit (onglet **Actions**) indique alors « correction à retirer ». Pensez aussi à prévenir le producteur (une fiche OpenStreetMap se corrige en deux minutes ; pour la santé, le professionnel déclare son changement à l'Assurance maladie et à l'ARS).
+Le référent note le changement dans `site/corrections.json` (bouton ✏️ sur GitHub) : action `deplacer` (nouvelle adresse et position) ou `fermer`. Le site applique la correction aussitôt, avec la mention « corrigé par… le… ». Chaque jour, le robot vérifie si la source a rattrapé son retard ; le bilan du jour (onglet **Actions**) indique alors « correction à retirer ». Pensez aussi à prévenir le producteur (une fiche OpenStreetMap se corrige en deux minutes ; pour la santé, le professionnel déclare son changement à l'Assurance maladie et à l'ARS).
 
 ## Reprendre le site en autonomie
 
@@ -70,4 +82,4 @@ Textes d'accueil, anecdotes, référents, dates des rencontres, témoignages. Le
 
 ## Sources et licences
 
-Données publiques sous Licence Ouverte Etalab 2.0 (Base adresse nationale, IGN, Éducation nationale, Assurance maladie, FINESS, Hub'eau, Rémi, SNCF, service-public.fr, Arcep, Géorisques, DVF, carte des loyers, ADEME, France Travail, DATAtourisme, RNA) ; OpenStreetMap © contributeurs OpenStreetMap, ODbL ; fond Plan IGN © IGN ; vues 360° Panoramax ; photos Wikimedia Commons (auteurs et licences indiqués sur le site). Bibliothèques Leaflet (BSD-2) et Pannellum (MIT) ; polices Raleway et Open Sans (SIL Open Font License 1.1).
+Données publiques sous Licence Ouverte Etalab 2.0 (Base adresse nationale, IGN, Éducation nationale, Assurance maladie, FINESS, Hub'eau, Insee, Cerema, Caf, Rémi, SNCF, service-public.fr, Arcep, Géorisques, DVF, carte des loyers, ADEME, France Travail, DATAtourisme, RNA) ; OpenStreetMap © contributeurs OpenStreetMap, ODbL ; fond Plan IGN © IGN ; vues 360° Panoramax ; photos Wikimedia Commons (auteurs et licences indiqués sur le site). Bibliothèques Leaflet (BSD-2) et Pannellum (MIT) ; polices Raleway et Open Sans (SIL Open Font License 1.1).
