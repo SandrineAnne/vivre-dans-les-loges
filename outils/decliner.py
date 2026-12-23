@@ -37,11 +37,11 @@ R("<title>Vivre dans le Pays Giennois — prototype</title>", "<title>Vivre dans
 R("dans un bassin d'emploi au bord de la Loire.", "dans une communauté de communes entre Loire et forêt d'Orléans.")
 R("textes d'accueil et charte à valider par le MEPAG.", "textes d'accueil et charte à valider par la communauté de communes.")
 R("À tenir à jour par le MEPAG", "À tenir à jour par la communauté de communes")
-R('aria-label="Vivre dans le Pays Giennois, accueil"', 'aria-label="Vivre dans les Loges, accueil"')
+R('aria-label="Vivre dans le Pays Giennois, accueil"', 'aria-label="Vivre dans la Communauté de communes des Loges, accueil"')
 RX(r'<svg width="42" height="42" viewBox="0 0 44 44" aria-hidden="true">.*?</svg>',
    '<svg width="42" height="42" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#f9f6ee" stroke="#108961" stroke-width="2"/><path d="M13 23l5-9 4 6 3-4 6 7z" fill="#0b5a40"/><path d="M17 22v3M27 21v4" stroke="#0b5a40" stroke-width="1.6"/><path d="M8 28q3.5-3 7 0t7 0 7 0 7 0" stroke="#108961" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M10 33q3-2.4 6 0t6 0 6 0 6 0" stroke="#9ecbbf" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="31" cy="13" r="2.6" fill="#aa4422"/></svg>')
 R("<span><b>Vivre dans le Pays Giennois</b><small>Accueil des nouveaux salariés · prototype</small></span>",
-  "<span><b>Vivre dans les Loges</b><small>Entre Loire et forêt · prototype</small></span>")
+  "<span><b>Vivre dans la Communauté de communes des Loges</b><small>Entre Loire et forêt · prototype</small></span>")
 
 # ------------------------------------------------------------ accueil
 R('<div class="credit">Gien, le château et la Loire · photo <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_et_%C3%A9glise_de_Gien_depuis_le_pont_(juillet_2025).JPG" target="_blank" rel="noopener">Florian Pépellin</a>, CC BY-SA 4.0</div>',
@@ -130,7 +130,7 @@ R("<li>Le site du MEPAG (Netlify ou son hébergeur actuel) les affiche.</li><li>
 R("Prototype de démonstration d'un portail d'accueil des nouveaux salariés du Pays Giennois, réalisé par les services du Département du Loiret pour être présenté au MEPAG (Mouvement des entreprises du Pays Giennois) et aux collectivités du bassin. Ce n'est pas un service officiel : il peut être modifié ou retiré à tout moment. Les textes d'accueil et la charte graphique doivent encore être validés par le MEPAG.",
   "Prototype de démonstration d'un portail d'accueil des nouveaux habitants et salariés de la Communauté de communes des Loges, réalisé par les services du Département du Loiret pour être présenté à la communauté de communes et à ses élus. Ce n'est pas un service officiel : il peut être modifié ou retiré à tout moment. Les textes d'accueil et la charte graphique, inspirée de celle de la communauté de communes sans en reprendre le logo, doivent encore être validés par elle.")
 R('<b style="color:#fff;font-family:Raleway,sans-serif;font-size:1.05rem">Vivre dans le Pays Giennois</b> — prototype d\'un portail d\'accueil des nouveaux arrivants, proposé au MEPAG et aux collectivités du bassin.',
-  '<b style="color:#fff;font-family:Raleway,sans-serif;font-size:1.05rem">Vivre dans les Loges</b> — prototype d\'un portail d\'accueil des nouveaux arrivants, proposé à la Communauté de communes des Loges.')
+  '<b style="color:#fff;font-family:Raleway,sans-serif;font-size:1.05rem">Vivre dans la Communauté de communes des Loges</b> — prototype d\'un portail d\'accueil des nouveaux arrivants, proposé à la Communauté de communes des Loges.')
 R("vues 360° Panoramax (Licence Ouverte) ; MEPAG. Extraction du 10/12/2026.", "vues 360° Panoramax (Licence Ouverte, CC BY-SA) ; photos Wikimedia Commons. Extraction du 11/12/2026.")
 R('Liens : <a href="https://mepag.fr/">mepag.fr</a>', 'Liens : <a href="https://www.cc-loges.fr/">cc-loges.fr</a>')
 R("SNCF, service-public.fr,", "SNCF, service-public.fr, Panoramax,", 0)
@@ -227,13 +227,13 @@ RX(r'"Le canal à la campagne":"The canal in the countryside",.*?"À deux pas, l
    '"La forêt au bout de la route":"The forest at the end of the road","Le canal d\'Orléans, à pied ou à vélo":"The Orléans canal, on foot or by bike","Reflets sur le canal":"Reflections on the canal","Un « petit Versailles » au bord de la Loire":"A “little Versailles” on the Loire","Le pont suspendu au petit matin":"The suspension bridge at dawn","Jargeau, de part et d\'autre du pont":"Jargeau, on both sides of the bridge","La Loire à vélo, cap sur Orléans":"The Loire by bike, heading for Orléans"')
 R('"Le Pays Giennois des enfants":"The Pays Giennois for kids"', '"Les Loges des enfants":"The Loges for kids"')
 R('"E.g. 12 rue Jeanne d\'Arc, Gien"', '"E.g. place du Martroi, Jargeau"')
-R('title:"Vivre dans le Pays Giennois"', 'title:"Vivre dans les Loges"')
+R('title:"Vivre dans le Pays Giennois"', 'title:"Vivre dans la Communauté de communes des Loges"')
 R('T("Le Pays Giennois des enfants")', 'T("Les Loges des enfants")')
 s = s.replace("🏆 Explorateur du Pays Giennois !", "🏆 Explorateur des Loges !")
 R('const tr=v.gare&&/Gien|Briare/.test(v.gare.t)&&D.trains?(D.trains[/Gien/.test(v.gare.t)?"Gien_aller":"Briare_aller"]||[]):[];', 'const tr=D.trains&&D.trains["Orléans_retour"]||[];const tc=c&&D.trajets&&D.trajets[c.i];')
 R('${ligneK("🚆","Gare",v.gare,tr.length?"Trains directs vers Paris-Bercy en semaine : "+tr.map(x=>x[0].replace(":","h")).join(", "):"")}', '${tc?`<tr><td>🚌</td><td>Car Rémi vers Orléans</td><td>${tc.n} départ${tc.n>1?"s":""} par jour en semaine, premier à ${tc.premier.replace(":","h")}, ≈ ${tc.med} min</td><td></td></tr>`:""}${ligneK("🚆","Gare",v.gare,tr.length?"Depuis Orléans, trains directs vers Paris-Austerlitz : "+tr.length+" par jour en semaine":"")}')
 s = s.replace("ienvenue au Pays Giennois !", "ienvenue dans les Loges !")
-R('Vivre dans le Pays Giennois · prototype · données publiques au', 'Vivre dans les Loges · prototype · données publiques au')
+R('Vivre dans le Pays Giennois · prototype · données publiques au', 'Vivre dans la Communauté de communes des Loges · prototype · données publiques au')
 R('🧒 Voir le Pays Giennois des enfants', '🧒 Voir les Loges des enfants')
 # ------------------------------------------------------------ troisième passe : sources pas encore branchées, stockage local propre
 R('function etat(d,ok,max){const a=ageJ(d);return {d,a,niv:a<=ok?"ok":a<=max?"retard":"panne"}}', 'function etat(d,ok,max){if(!d)return {d:null,a:null,niv:"attente"};const a=ageJ(d);return {d,a,niv:a<=ok?"ok":a<=max?"retard":"panne"}}')
