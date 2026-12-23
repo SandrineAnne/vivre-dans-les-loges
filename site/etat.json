@@ -8,9 +8,9 @@
    "maj": "2026-12-23",
    "suite": 0,
    "chg": {
-    "ajouts": 6,
+    "ajouts": 0,
     "retraits": 0,
-    "modifs": 5
+    "modifs": 0
    }
   },
   "ft_ag": {
@@ -36,7 +36,7 @@
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 1
+    "modifs": 0
    }
   },
   "ft_ev": {
@@ -47,9 +47,9 @@
    "maj": "2026-12-23",
    "suite": 0,
    "chg": {
-    "ajouts": 3,
-    "retraits": 2,
-    "modifs": 1
+    "ajouts": 0,
+    "retraits": 1,
+    "modifs": 0
    }
   },
   "controle": {
@@ -81,9 +81,9 @@
    "maj": "2026-12-23",
    "suite": 0,
    "chg": {
-    "ajouts": 2,
+    "ajouts": 0,
     "retraits": 0,
-    "modifs": 24
+    "modifs": 13
    }
   },
   "dae": {
@@ -107,8 +107,8 @@
    "maj": "2026-12-23",
    "suite": 0,
    "chg": {
-    "ajouts": 0,
-    "retraits": 0,
+    "ajouts": 23,
+    "retraits": 17,
     "modifs": 0
    }
   },
@@ -129,7 +129,7 @@
    ]
   }
  },
- "nuit": "2026-12-23T06:33Z",
+ "nuit": "2026-12-23T16:13Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
@@ -139,7 +139,7 @@
   }
  ],
  "jour_passages": "2026-12-23",
- "passages": 1,
+ "passages": 2,
  "hist": [
   {
    "j": "2026-12-22",
@@ -151,7 +151,7 @@
    "j": "2026-12-23",
    "ok": 10,
    "ko": [],
-   "chg": 44
+   "chg": 54
   }
  ]
 }
