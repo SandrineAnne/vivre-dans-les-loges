@@ -1,4 +1,4 @@
-# Vivre dans les Loges — prototype
+# Vivre dans la Communauté de communes des Loges — prototype
 
 > [!WARNING]
 > ## Démonstration non officielle et non contractuelle
