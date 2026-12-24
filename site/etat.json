@@ -2,23 +2,23 @@
  "sources": {
   "tourisme": {
    "lib": "Sorties, balades et lieux (DATAtourisme)",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0,
    "chg": {
-    "ajouts": 0,
+    "ajouts": 1,
     "retraits": 0,
-    "modifs": 0
+    "modifs": 2
    }
   },
   "ft_ag": {
    "lib": "Agences France Travail",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -28,23 +28,23 @@
   },
   "ft_lbb": {
    "lib": "Entreprises qui recrutent (France Travail)",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0,
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 0
+    "modifs": 2
    }
   },
   "ft_ev": {
    "lib": "Événements emploi (France Travail)",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -54,18 +54,18 @@
   },
   "controle": {
    "lib": "Contrôle avant publication",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0
   },
   "sante": {
    "lib": "Professionnels et lieux de santé (Assurance maladie, FINESS)",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -75,10 +75,10 @@
   },
   "carbu": {
    "lib": "Prix des carburants (prix-carburants.gouv.fr)",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -88,10 +88,10 @@
   },
   "dae": {
    "lib": "Défibrillateurs (Géo'DAE)",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -101,10 +101,10 @@
   },
   "entr": {
    "lib": "Entreprises du territoire (SIRENE, Insee)",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -114,7 +114,7 @@
   },
   "contenus": {
    "lib": "Textes, rencontres et contacts (Grist)",
-   "essai": "2026-12-23",
+   "essai": "2026-12-24",
    "vu": true,
    "suite": 0,
    "ok": true,
@@ -123,13 +123,13 @@
     "retraits": 0,
     "modifs": 0
    },
-   "maj": "2026-12-23",
+   "maj": "2026-12-24",
    "avert": [
     "9 histoire(s) insolite(s) sans source précise (colonne Source : lien ou référence)"
    ]
   }
  },
- "nuit": "2026-12-23T16:30Z",
+ "nuit": "2026-12-24T06:44Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
@@ -138,8 +138,8 @@
    "retirer": false
   }
  ],
- "jour_passages": "2026-12-23",
- "passages": 3,
+ "jour_passages": "2026-12-24",
+ "passages": 1,
  "hist": [
   {
    "j": "2026-12-22",
@@ -152,6 +152,12 @@
    "ok": 10,
    "ko": [],
    "chg": 54
+  },
+  {
+   "j": "2026-12-24",
+   "ok": 10,
+   "ko": [],
+   "chg": 5
   }
  ]
 }
