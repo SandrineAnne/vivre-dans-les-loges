@@ -11,7 +11,7 @@ Site : https://sandrineanne.github.io/vivre-dans-les-loges/
 https://github.com/SandrineAnne/vivre-dans-un-territoire/blob/main/PAS-A-PAS-GRIST.md
 
 Textes du site, phrases des communes, dates des rencontres, contacts et histoires insolites se modifient
-dans le document Grist « Vivre dans les Loges — contenus du site » : https://docs.getgrist.com/fWwTi2ZqjDWh/Vivre-dans-les-Loges-contenus-du-site
+dans le document Grist « Vivre dans les Loges — contenus du site » : https://vivre.getgrist.com/k3Tykrvu8uwm/Vivre-dans-les-Loges-contenus-du-site
 
 - **Dans Grist, on écrit ; le robot publie.** Plusieurs fois par jour, il relit le document, contrôle chaque valeur
   et met le site à jour (moins d'une heure). Pour publier tout de suite : onglet **Actions** du dépôt →
