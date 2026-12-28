@@ -10,7 +10,7 @@
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 7
+    "modifs": 0
    },
    "avant": true
   },
@@ -75,7 +75,7 @@
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 0
+    "modifs": 159
    },
    "avant": true
   },
@@ -88,8 +88,8 @@
    "suite": 0,
    "chg": {
     "ajouts": 0,
-    "retraits": 4,
-    "modifs": 18
+    "retraits": 0,
+    "modifs": 0
    },
    "avant": true
   },
@@ -246,7 +246,7 @@
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 1
+    "modifs": 0
    },
    "avant": true
   },
@@ -265,7 +265,7 @@
    "avant": true
   }
  },
- "nuit": "2026-12-28T07:25Z",
+ "nuit": "2026-12-28T08:49Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
@@ -275,7 +275,7 @@
   }
  ],
  "jour_passages": "2026-12-28",
- "passages": 1,
+ "passages": 2,
  "hist": [
   {
    "j": "2026-12-22",
@@ -321,8 +321,162 @@
     "ft_ev",
     "ft_lbb"
    ],
-   "chg": 30
+   "chg": 159
   }
  ],
- "grist_vu": "k3Tykrvu8uwm 2026-12-24T11:23:05.634Z"
+ "grist_vu": "k3Tykrvu8uwm 2026-12-24T11:23:05.634Z",
+ "formes": {
+  "sorties": {
+   "vues": [
+    "uuid",
+    "label",
+    "type",
+    "isLocatedAt",
+    "hasContact",
+    "takesPlaceAt"
+   ]
+  },
+  "balades": {
+   "vues": [
+    "uuid",
+    "label",
+    "type",
+    "isLocatedAt",
+    "hasContact"
+   ]
+  },
+  "lieux touristiques": {
+   "vues": [
+    "uuid",
+    "label",
+    "type",
+    "isLocatedAt",
+    "hasContact"
+   ]
+  },
+  "professionnels de santé": {
+   "vues": [
+    "nom",
+    "code_commune",
+    "libelle_profession",
+    "coordonnees",
+    "adresse3",
+    "code_postal",
+    "convention",
+    "telephone"
+   ]
+  },
+  "établissements de santé": {
+   "vues": [
+    "com_code",
+    "rslongue",
+    "rs",
+    "libcategetab",
+    "coord",
+    "numvoie",
+    "typvoie",
+    "voie",
+    "telephone",
+    "address"
+   ]
+  },
+  "carburants": {
+   "vues": [
+    "id",
+    "latitude",
+    "longitude",
+    "Adresse",
+    "Ville",
+    "Automate 24-24 (oui/non)",
+    "Prix Gazole",
+    "Prix Gazole mis à jour le",
+    "Prix E10",
+    "Prix E10 mis à jour le",
+    "Prix SP95",
+    "Prix SP95 mis à jour le",
+    "Prix SP98",
+    "Prix SP98 mis à jour le",
+    "Prix E85",
+    "Prix E85 mis à jour le",
+    "Prix GPLc",
+    "Prix GPLc mis à jour le"
+   ]
+  },
+  "défibrillateurs": {
+   "vues": [
+    "c_lat_coor1",
+    "c_long_coor1",
+    "c_nom",
+    "c_acc",
+    "c_acc_lib",
+    "c_acc_complt",
+    "c_dispo_horaires",
+    "c_etat_fonct",
+    "c_doublon"
+   ]
+  },
+  "entreprises": {
+   "vues": [
+    "nom_complet",
+    "nature_juridique",
+    "statut_diffusion",
+    "activite_principale",
+    "matching_etablissements"
+   ]
+  },
+  "établissements": {
+   "vues": [
+    "siret",
+    "commune",
+    "etat_administratif",
+    "statut_diffusion_etablissement",
+    "activite_principale",
+    "liste_enseignes",
+    "tranche_effectif_salarie",
+    "latitude",
+    "longitude"
+   ]
+  },
+  "bilans des cantines": {
+   "vues": [
+    "canteen_id",
+    "canteen_city_insee_code",
+    "canteen_sector_list",
+    "canteen_management_type",
+    "canteen_production_type",
+    "teledeclaration_ratio_bio",
+    "teledeclaration_ratio_egalim_hors_bio"
+   ]
+  },
+  "registre des cantines": {
+   "vues": [
+    "id",
+    "city_insee_code",
+    "sector_list",
+    "active_on_ma_cantine",
+    "daily_meal_count",
+    "management_type",
+    "production_type"
+   ]
+  },
+  "fermes bio": {
+   "vues": [
+    "siret",
+    "venteAnnuaire",
+    "categories",
+    "activites",
+    "certificats",
+    "productions",
+    "adressesOperateurs",
+    "siteWebs"
+   ]
+  },
+  "adresses des fermes bio": {
+   "vues": [
+    "codeCommune",
+    "active",
+    "typeAdresseOperateurs"
+   ]
+  }
+ }
 }
