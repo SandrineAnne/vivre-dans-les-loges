@@ -2,24 +2,24 @@
  "sources": {
   "tourisme": {
    "lib": "Sorties, balades et lieux (DATAtourisme)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
-    "ajouts": 0,
+    "ajouts": 2,
     "retraits": 0,
-    "modifs": 0
+    "modifs": 2
    },
    "avant": true
   },
   "ft_ag": {
    "lib": "Agences France Travail",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -30,10 +30,24 @@
   },
   "ft_lbb": {
    "lib": "Entreprises qui recrutent (France Travail)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
+   "suite": 0,
+   "chg": {
+    "ajouts": 0,
+    "retraits": 0,
+    "modifs": 2
+   },
+   "avant": true
+  },
+  "ft_ev": {
+   "lib": "Événements emploi (France Travail)",
+   "essai": "2026-12-30",
+   "vu": true,
+   "ok": true,
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -42,35 +56,21 @@
    },
    "avant": true
   },
-  "ft_ev": {
-   "lib": "Événements emploi (France Travail)",
-   "essai": "2026-12-29",
-   "vu": true,
-   "ok": true,
-   "maj": "2026-12-29",
-   "suite": 0,
-   "chg": {
-    "ajouts": 2,
-    "retraits": 0,
-    "modifs": 0
-   },
-   "avant": true
-  },
   "controle": {
    "lib": "Contrôle avant publication",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "avant": true
   },
   "sante": {
    "lib": "Professionnels et lieux de santé (Assurance maladie, FINESS)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -81,24 +81,24 @@
   },
   "carbu": {
    "lib": "Prix des carburants (prix-carburants.gouv.fr)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
-    "retraits": 0,
-    "modifs": 0
+    "retraits": 2,
+    "modifs": 9
    },
    "avant": true
   },
   "dae": {
    "lib": "Défibrillateurs (Géo'DAE)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -109,13 +109,13 @@
   },
   "entr": {
    "lib": "Entreprises du territoire (SIRENE, Insee)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
-    "ajouts": 0,
+    "ajouts": 1,
     "retraits": 0,
     "modifs": 0
    },
@@ -123,7 +123,7 @@
   },
   "contenus": {
    "lib": "Textes, rencontres et contacts (Grist)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "suite": 0,
    "ok": true,
@@ -132,7 +132,7 @@
     "retraits": 0,
     "modifs": 0
    },
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "avert": [
     "9 histoire(s) insolite(s) sans source précise (colonne Source : lien ou référence)"
    ],
@@ -140,24 +140,24 @@
   },
   "q_population": {
    "lib": "Population (Insee, à chaque édition)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
-   "ok": true,
+   "ok": false,
    "maj": "2026-12-29",
-   "suite": 0,
-   "chg": {
-    "ajouts": 0,
-    "retraits": 0,
-    "modifs": 0
-   },
-   "avant": true
+   "suite": 1,
+   "chg": null,
+   "avant": true,
+   "jour_echec": "2026-12-30",
+   "raison": "La source était injoignable ou en panne.",
+   "consigne": "Rien à faire si c'est passager ; au-delà de quelques nuits, vérifier que le service fonctionne.",
+   "detail": "Remote end closed connection without response"
   },
   "q_taxe": {
    "lib": "Taxe foncière (DGFiP, à chaque édition)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -168,10 +168,10 @@
   },
   "q_etes": {
    "lib": "Jours très chauds vers 2050 (Météo-France, à chaque édition)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -182,10 +182,10 @@
   },
   "q_meteo": {
    "lib": "Soleil, pluie, chaleur et gel (Météo-France, chaque année)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -196,10 +196,10 @@
   },
   "q_eau": {
    "lib": "Prix de l'eau (observatoire SISPEA, chaque semaine)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -210,10 +210,10 @@
   },
   "q_cantines": {
    "lib": "Cantines scolaires (« ma cantine »)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -224,10 +224,10 @@
   },
   "q_fermes": {
    "lib": "Fermes bio en vente directe (Agence Bio)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -238,24 +238,24 @@
   },
   "q_air": {
    "lib": "Qualité de l'air (Atmo)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 0
+    "modifs": 1
    },
    "avant": true
   },
   "q_bruit": {
    "lib": "Bruit des grands axes (préfecture, tous les cinq ans environ)",
-   "essai": "2026-12-29",
+   "essai": "2026-12-30",
    "vu": true,
    "ok": true,
-   "maj": "2026-12-29",
+   "maj": "2026-12-30",
    "suite": 0,
    "chg": {
     "ajouts": 0,
@@ -265,7 +265,7 @@
    "avant": true
   }
  },
- "nuit": "2026-12-29T11:37Z",
+ "nuit": "2026-12-30T07:18Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
@@ -274,8 +274,8 @@
    "retirer": false
   }
  ],
- "jour_passages": "2026-12-29",
- "passages": 3,
+ "jour_passages": "2026-12-30",
+ "passages": 1,
  "hist": [
   {
    "j": "2026-12-22",
@@ -328,6 +328,14 @@
    "ok": 19,
    "ko": [],
    "chg": 23
+  },
+  {
+   "j": "2026-12-30",
+   "ok": 18,
+   "ko": [
+    "q_population"
+   ],
+   "chg": 19
   }
  ],
  "grist_vu": "k3Tykrvu8uwm 2026-12-24T11:23:05.634Z",
