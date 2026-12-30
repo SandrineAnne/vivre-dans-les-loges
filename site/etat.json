@@ -8,9 +8,9 @@
    "maj": "2026-12-30",
    "suite": 0,
    "chg": {
-    "ajouts": 2,
+    "ajouts": 0,
     "retraits": 0,
-    "modifs": 2
+    "modifs": 0
    },
    "avant": true
   },
@@ -38,7 +38,7 @@
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 2
+    "modifs": 0
    },
    "avant": true
   },
@@ -50,7 +50,7 @@
    "maj": "2026-12-30",
    "suite": 0,
    "chg": {
-    "ajouts": 0,
+    "ajouts": 2,
     "retraits": 0,
     "modifs": 0
    },
@@ -88,8 +88,8 @@
    "suite": 0,
    "chg": {
     "ajouts": 0,
-    "retraits": 2,
-    "modifs": 9
+    "retraits": 0,
+    "modifs": 0
    },
    "avant": true
   },
@@ -115,7 +115,7 @@
    "maj": "2026-12-30",
    "suite": 0,
    "chg": {
-    "ajouts": 1,
+    "ajouts": 0,
     "retraits": 0,
     "modifs": 0
    },
@@ -142,15 +142,15 @@
    "lib": "Population (Insee, à chaque édition)",
    "essai": "2026-12-30",
    "vu": true,
-   "ok": false,
-   "maj": "2026-12-29",
-   "suite": 1,
-   "chg": null,
-   "avant": true,
-   "jour_echec": "2026-12-30",
-   "raison": "La source était injoignable ou en panne.",
-   "consigne": "Rien à faire si c'est passager ; au-delà de quelques nuits, vérifier que le service fonctionne.",
-   "detail": "Remote end closed connection without response"
+   "ok": true,
+   "maj": "2026-12-30",
+   "suite": 0,
+   "chg": {
+    "ajouts": 0,
+    "retraits": 0,
+    "modifs": 0
+   },
+   "avant": true
   },
   "q_taxe": {
    "lib": "Taxe foncière (DGFiP, à chaque édition)",
@@ -246,7 +246,7 @@
    "chg": {
     "ajouts": 0,
     "retraits": 0,
-    "modifs": 1
+    "modifs": 0
    },
    "avant": true
   },
@@ -265,7 +265,7 @@
    "avant": true
   }
  },
- "nuit": "2026-12-30T07:18Z",
+ "nuit": "2026-12-30T11:14Z",
  "corrections": [
   {
    "nom": "Pharmacie de Tigy",
@@ -275,7 +275,7 @@
   }
  ],
  "jour_passages": "2026-12-30",
- "passages": 1,
+ "passages": 2,
  "hist": [
   {
    "j": "2026-12-22",
@@ -331,10 +331,8 @@
   },
   {
    "j": "2026-12-30",
-   "ok": 18,
-   "ko": [
-    "q_population"
-   ],
+   "ok": 19,
+   "ko": [],
    "chg": 19
   }
  ],
